@@ -83,11 +83,36 @@ As a performance-oriented developer, my local environment is built for speed and
 
 
 ---
+## Live Production & Recruiter Inspection Guide
+
+**VOLEURA (`v1.0.1`)** is deployed and ready for live technical inspection at **[voleura-store.vercel.app](https://voleura-store.vercel.app/)**.
+
+### Instant Demo Credentials
+Use the built-in customer account at [`/login`](https://voleura-store.vercel.app/login) or register a new test account directly in the browser:
+
+* **Email:** `demo@voleura.com`
+* **Password:** `VoleuraDemo2026`
+
+### Key Routes & Features to Inspect
+
+| Area | Direct Route | What to Test |
+| :--- | :--- | :--- |
+| **Storefront & MegaMenu** | [`/`](https://voleura-store.vercel.app/) | Switch between **WOMEN** and **MEN**, hover desktop 4-column category MegaMenus, and test live predictive search. |
+| **Catalog & Product Details** | [`/shop/women/hijab`](https://voleura-store.vercel.app/shop/women/hijab) | Filter by category/price/size, sort products, and open any item to inspect the `SizeGuideModal` and `ProductReviewsDrawer`. |
+| **Cart, Wishlist & Checkout** | [`/cart`](https://voleura-store.vercel.app/cart) | Save items to Wishlist, add sizes to Bag, apply promo codes, and refresh the page to verify Redux + `localStorage` persistence. |
+| **VOLEURA Credit Card** | [`/credit-card/overview`](https://voleura-store.vercel.app/credit-card/overview) | Test the interactive 3% Rewards Estimator, 60-second soft eligibility check, and [`/credit-card/details`](https://voleura-store.vercel.app/credit-card/details) rates breakdown. |
+| **Customer Care & Global Suite** | [`/help`](https://voleura-store.vercel.app/help) | Search live help topics, inspect URL-synced [`/faq?topic=returns`](https://voleura-store.vercel.app/faq?topic=returns), and filter regional shipping corridors at [`/global`](https://voleura-store.vercel.app/global). |
+| **Mobile & Tablet Drawer** | `375px` / `768px` viewport | Open the slide-over drawer and toggle **WOMEN ↔ MEN** to inspect editorial photography, live product thumbnails, and the Credit Card badge. |
+
+### Under-the-Hood DevTools Checks
+Technical reviewers opening Chrome DevTools (`F12`) on production can verify:
+1. **Salted Web Crypto (`SHA-256`) Auth Storage:** Open **Application → Local Storage → `voleura_registered_users`** to verify credentials are stored with a 16-byte `passwordSalt` and 64-character `passwordHash` (zero plain-text passwords), while `voleura_auth_session` strips all hash and salt fields.
+2. **SPA Rewrites & Security Headers:** Hard-refresh (`Ctrl + Shift + R`) any deep route such as `/shop/women/hijab` and inspect **Network → Response Headers** to verify status `200` alongside `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, and `Permissions-Policy`.
+3. **Crawler & Metadata Endpoints:** Inspect [`/robots.txt`](https://voleura-store.vercel.app/robots.txt), [`/sitemap.xml`](https://voleura-store.vercel.app/sitemap.xml), and [`/llms.txt`](https://voleura-store.vercel.app/llms.txt).
 
 ### 🌟 Featured Architecture (Coming Soon):
-1. **Fashion Store**: A sophisticated E-commerce ecosystem engineered for high-end fashion.
-2. **Book Store**: A massive library platform featuring advanced styling architecture and adaptive themes.
-3. **Renewable Energy Hub**: A high-impact, interactive landing page showcasing modern sustainable solutions.
+1. **Book Store**: A massive library platform featuring advanced styling architecture and adaptive themes.
+2. **Renewable Energy Hub**: A high-impact, interactive landing page showcasing modern sustainable solutions.
 
 ---
 
