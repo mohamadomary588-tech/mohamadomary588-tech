@@ -119,7 +119,7 @@ Technical reviewers opening Chrome DevTools (`F12`) on production can verify:
 ### 📫 Connect for Collaboration
 - 📱 **Direct Business WhatsApp:** [https://wa.me/963930159729?text=Hello%20Mohammed,%20I%20saw%20your%20GitHub%20portfolio%20and%20I'm%20interested%20in%20your%20services.]
 - 💼 **LinkedIn Professional:** [www.linkedin.com/in/mohammad-omary-9011b33a8]
-- 🌐 **Live Portfolio:** [https://portfolio-rust-psi-96.vercel.app/]
+- 🌐 **Live Portfolio:** Soon!
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mohamadomary588-tech&label=Profile%20Views&color=0e75b6&style=flat" />
