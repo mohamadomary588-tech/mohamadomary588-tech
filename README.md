@@ -1,6 +1,6 @@
 # 👋 Hello World! I'm Mohammed Omary
 
-![My Header](https://capsule-render.vercel.app/api?type=wave&color=000000&height=250&section=header&text=Mohammed%20%7C%20Frontend%20Engineer&fontSize=55&animation=fadeIn&fontColor=38b2ac&fontAlignY=40)
+![My Header](https://capsule-render.vercel.app/api?type=wave&color=000000&height=250§ion=header&text=Mohammed%20%7C%20Frontend%20Engineer&fontSize=55&animation=fadeIn&fontColor=38b2ac&fontAlignY=40)
 
 ### 🚀 Professional Philosophy
 I am a dedicated **Frontend Software Engineer** with **2 years of hands-on experience** in architecting high-performance, scalable, and visually immersive web applications. My core expertise is built around the **React.js ecosystem**, where I transform complex UI/UX wireframes into pixel-perfect, production-ready reality with a focus on clean, maintainable code.
@@ -72,7 +72,6 @@ As a performance-oriented developer, my local environment is built for speed and
 
 <p align="center">
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/SASS-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="SASS" />
 </p>
 
 <p align="center">
@@ -90,8 +89,8 @@ As a performance-oriented developer, my local environment is built for speed and
 ### Instant Demo Credentials
 Use the built-in customer account at [`/login`](https://voleura-store.vercel.app/login) or register a new test account directly in the browser:
 
-* **Email:** `demo@voleura.com`
-* **Password:** `VoleuraDemo2026`
+- **Email:** `demo@voleura.com`
+- **Password:** `VoleuraDemo2026`
 
 ### Key Routes & Features to Inspect
 
@@ -109,6 +108,35 @@ Technical reviewers opening Chrome DevTools (`F12`) on production can verify:
 1. **Salted Web Crypto (`SHA-256`) Auth Storage:** Open **Application → Local Storage → `voleura_registered_users`** to verify credentials are stored with a 16-byte `passwordSalt` and 64-character `passwordHash` (zero plain-text passwords), while `voleura_auth_session` strips all hash and salt fields.
 2. **SPA Rewrites & Security Headers:** Hard-refresh (`Ctrl + Shift + R`) any deep route such as `/shop/women/hijab` and inspect **Network → Response Headers** to verify status `200` alongside `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, and `Permissions-Policy`.
 3. **Crawler & Metadata Endpoints:** Inspect [`/robots.txt`](https://voleura-store.vercel.app/robots.txt), [`/sitemap.xml`](https://voleura-store.vercel.app/sitemap.xml), and [`/llms.txt`](https://voleura-store.vercel.app/llms.txt).
+
+---
+
+**Aethera Weather (`v1.0.0`)** is deployed and ready for live technical inspection at **[aethera-weather-ivory.vercel.app](https://aethera-weather-ivory.vercel.app/)**.
+
+### Instant Open Access & Telemetry Controls
+Open the bilingual Oman meteorological observatory directly with zero login friction to inspect live telemetry across **291 verified locations** (11 Governorates, 63 Wilayats, 139 Cities, and 78 Neighborhoods):
+
+- **Live Telemetry Feeds:** Open-Meteo (Forecast, Air Quality, ERA5 Archive, Marine), NASA EONET, USGS ComCat, and Wikimedia APIs
+- **Adaptive Controls:** Switch **EN ↔ العربية (RTL)**, **Dark ↔ Light** themes, **°C ↔ °F**, and **12h ↔ 24h** `Asia/Muscat` (GST) clock formats in real time
+
+### Key Routes & Features to Inspect
+
+| Area | Direct Route | What to Test |
+| :--- | :--- | :--- |
+| **Live Observatory & Hero** | [`/`](https://aethera-weather-ivory.vercel.app/) | Inspect the live `Asia/Muscat` clock, current KPI weather hero, 4-tier Oman predictive search, and viewport-deferred Hourly, Details, Monthly, and Historical Trends sections. |
+| **48-Hour Hourly Forecast** | [`/hourly`](https://aethera-weather-ivory.vercel.app/hourly) | Explore interactive 48-hour temperature, precipitation, UV, humidity, and wind charts paired with 10-year ERA5 climate records. |
+| **Monthly Calendar & Normals** | [`/monthly`](https://aethera-weather-ivory.vercel.app/monthly) | Inspect the 12-month Oman weather calendar combining observed telemetry, live 16-day forecasts, and coordinate-matched historical climate normals. |
+| **Cyclone & Marine Tracker** | [`/hurricanes`](https://aethera-weather-ivory.vercel.app/hurricanes) | Monitor live NASA EONET Arabian Sea tropical cyclones, 4-sector Oman coastal marine buoys, wave heights, sea surface temperatures, and official IMD scales. |
+| **Regional Seismic Observatory** | [`/earthquakes`](https://aethera-weather-ivory.vercel.app/earthquakes) | Inspect live USGS ComCat GeoJSON earthquake feeds covering Oman, the Makran Subduction Zone, Strait of Hormuz, and Owen Fracture Zone. |
+| **Air Quality & Dust Center** | [`/air-quality`](https://aethera-weather-ivory.vercel.app/air-quality) | Review live US EPA & European AQI, 5-day desert dust and ozone forecasts, 6-pollutant breakdowns, and the 11-Governorate Oman clarity map. |
+| **Oman Microclimate Explorer** | [`/discover`](https://aethera-weather-ivory.vercel.app/discover) | Compare live mountain, wadi, coastal, and desert weather across 12 iconic Omani destinations with Wikimedia photography and seasonal travel guides. |
+| **Mobile Drawer, RTL & PWA** | `375px` / `768px` viewport | Open the lazy-loaded 4-tier Oman explorer drawer, toggle **EN ↔ العربية** (on-demand `Cairo` font + logical RTL mirroring), and test standalone home-screen installation. |
+
+### Under-the-Hood DevTools Checks
+Technical reviewers opening Chrome DevTools (`F12`) on production can verify:
+1. **CSP-Safe Validation & Non-Blocking Persistence (`Zod v4` + `Redux Persist`):** Open **Application → Local Storage → `persist:aethera-weather-root`** to verify whitelisted `settings` and `governorate` preferences rehydrate seamlessly across reloads without a render-blocking `PersistGate`, while all live API payloads are validated at the boundary via `Zod v4` in `jitless` mode (zero `unsafe-eval`).
+2. **SPA Rewrites, Strict CSP & Security Headers:** Hard-refresh (`Ctrl + Shift + R`) any deep route such as `/hurricanes` or `/air-quality` and inspect **Network → Response Headers** to verify status `200` alongside strict `Content-Security-Policy` (whitelisting only exact Open-Meteo, NASA EONET, USGS, and Wikimedia origins), `Strict-Transport-Security` (`preload`), `Cross-Origin-Opener-Policy`, `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, and `Permissions-Policy`.
+3. **Code-Splitting, PWA & Crawler Endpoints:** Inspect Vite 8 (`Rolldown`/`Oxc`) vendor chunks and preloaded self-hosted variable fonts in **Network**, alongside [`/manifest.webmanifest`](https://aethera-weather-ivory.vercel.app/manifest.webmanifest), [`/robots.txt`](https://aethera-weather-ivory.vercel.app/robots.txt), [`/sitemap.xml`](https://aethera-weather-ivory.vercel.app/sitemap.xml), [`/llms.txt`](https://aethera-weather-ivory.vercel.app/llms.txt), and the compressed `1200×630` [`/og-image.jpg`](https://aethera-weather-ivory.vercel.app/og-image.jpg).
 
 ### 🌟 Featured Architecture (Coming Soon):
 1. **Book Store**: A massive library platform featuring advanced styling architecture and adaptive themes.
