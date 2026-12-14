@@ -3,7 +3,7 @@
 ![My Header](https://capsule-render.vercel.app/api?type=wave&color=000000&height=250§ion=header&text=Mohammed%20%7C%20Frontend%20Engineer&fontSize=55&animation=fadeIn&fontColor=38b2ac&fontAlignY=40)
 
 ### 🚀 Professional Philosophy
-I am a dedicated **Frontend Software Engineer** with **2 years of hands-on experience** in architecting high-performance, scalable, and visually immersive web applications. My core expertise is built around the **React.js ecosystem**, where I transform complex UI/UX wireframes into pixel-perfect, production-ready reality with a focus on clean, maintainable code.
+I am a dedicated **Frontend Software Engineer** with ** over 2 years of hands-on experience** in architecting high-performance, scalable, and visually immersive web applications. My core expertise is built around the **React.js ecosystem**, where I transform complex UI/UX wireframes into pixel-perfect, production-ready reality with a focus on clean, maintainable code.
 
 - ⚙️ **Performance Core:** Expert in optimizing Core Web Vitals and SEO.
 - 🎨 **Modern Aesthetics:** Leveraging Tailwind CSS and SASS for sophisticated, responsive interfaces.
