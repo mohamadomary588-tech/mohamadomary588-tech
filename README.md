@@ -138,6 +138,41 @@ Technical reviewers opening Chrome DevTools (`F12`) on production can verify:
 2. **SPA Rewrites, Strict CSP & Security Headers:** Hard-refresh (`Ctrl + Shift + R`) any deep route such as `/hurricanes` or `/air-quality` and inspect **Network → Response Headers** to verify status `200` alongside strict `Content-Security-Policy` (whitelisting only exact Open-Meteo, NASA EONET, USGS, and Wikimedia origins), `Strict-Transport-Security` (`preload`), `Cross-Origin-Opener-Policy`, `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, and `Permissions-Policy`.
 3. **Code-Splitting, PWA & Crawler Endpoints:** Inspect Vite 8 (`Rolldown`/`Oxc`) vendor chunks and preloaded self-hosted variable fonts in **Network**, alongside [`/manifest.webmanifest`](https://aethera-weather-ivory.vercel.app/manifest.webmanifest), [`/robots.txt`](https://aethera-weather-ivory.vercel.app/robots.txt), [`/sitemap.xml`](https://aethera-weather-ivory.vercel.app/sitemap.xml), [`/llms.txt`](https://aethera-weather-ivory.vercel.app/llms.txt), and the compressed `1200×630` [`/og-image.jpg`](https://aethera-weather-ivory.vercel.app/og-image.jpg).
 
+
+---
+
+**Miqatak | ميقاتك (`v1.0.1`)** is deployed and ready for live technical inspection at **[miqatak-prayer.vercel.app](https://miqatak-prayer.vercel.app/)**.
+
+### Instant Open Access & Architecture Highlights
+Open the privacy-first, bilingual Islamic prayer and devotional suite with zero login friction—powered by local astronomical calculation (`adhan`) and strict client-side data boundaries (`React 19`, `Vite 8`, `Tailwind CSS v4`, `Redux Toolkit`, `Zod v4`):
+
+- **Verified External Sources:** AlQuran Cloud (`quran-uthmani` Arabic script & `en.sahih` translation of meanings), Open-Meteo Geocoding (verified IANA timezones), and optional opt-in BigDataCloud GPS reverse lookup
+- **Adaptive Controls:** Switch **EN ↔ العربية (RTL)**, **Dark ↔ Light** themes, regional calculation authorities (MWL, Umm al-Qura, Egyptian, Karachi, ISNA, Dubai, Kuwait, Qatar, MUIS, Diyanet), and Asr juristic school (**Majority: Shafi'i / Maliki / Hanbali 1×** vs. **Hanafi 2×**)
+- **DevOps & Container Parity:** Automated Vercel edge delivery mirrored by a multi-stage `Dockerfile`, hardened `docker/nginx.conf`, and GitHub Actions CI/CD publishing `miqatak-prayer:1.0.1` to GHCR
+
+### Key Routes & Features to Inspect
+
+| Area | Direct Route | What to Test |
+| :--- | :--- | :--- |
+| **Prayer Times & Countdown** | [`/`](https://miqatak-prayer.vercel.app/) | Inspect multi-timezone schedules computed locally via `adhan`, live city clock, next-prayer countdown, global city search, and optional GPS lookup. |
+| **Hijri & Gregorian Calendar** | [`/calendar`](https://miqatak-prayer.vercel.app/calendar) | Browse the dual monthly calendar with adjustable Hijri day offset and explicit local crescent-sighting (*Hilal*) variance guidance. |
+| **Al-Quran Reader** | [`/quran`](https://miqatak-prayer.vercel.app/quran) | Read 114 Surahs in verified Uthmani script with optional Saheeh International English translation, Verse Cards & Mushaf Flow modes, on-demand `Amiri` calligraphy, Bismillah safeguards (Al-Fatihah, At-Tawbah, 27:30), and up to 50 local bookmarks. |
+| **Qibla Compass** | [`/tools/qibla`](https://miqatak-prayer.vercel.app/tools/qibla) | Check spherical great-circle bearing toward the Kaaba (`21.4225° N, 39.8262° E`) with mobile compass sensor support and manual true-north dial fallback. |
+| **Digital Tasbih & Adhkar** | [`/tools/tasbih`](https://miqatak-prayer.vercel.app/tools/tasbih) | Test the on-device remembrance counter, cited morning/evening Adhkar checklists, and clearly labeled custom Dhikr entries. |
+| **Sunnah & Midnight Times** | [`/tools/sunnah`](https://miqatak-prayer.vercel.app/tools/sunnah) | Review live Maghrib-to-Fajr Islamic midnight, last third of the night, and prohibited prayer windows with scholarly-difference disclosures (*dhawat al-asbab*). |
+| **Monthly Timetable** | [`/tools/timetable`](https://miqatak-prayer.vercel.app/tools/timetable) | Inspect the full monthly prayer schedule formatted accurately to the active city's verified IANA timezone. |
+| **Methodology & Support** | [`/about`](https://miqatak-prayer.vercel.app/about) | Audit calculation formulas, source provenance, and privacy disclosures, plus Zod-validated forms at [`/contact`](https://miqatak-prayer.vercel.app/contact) and [`/report-timing`](https://miqatak-prayer.vercel.app/report-timing) (with privacy-rounded `~1.1 km` diagnostics & **Copy Structured Report** fallback). |
+| **Mobile Drawer, RTL & A11y** | `375px` / `768px` viewport | Toggle **EN ↔ العربية** logical RTL mirroring and **Dark ↔ Light** themes, verifying WCAG AAA `.mq-btn-primary` contrast (`7.6:1` Light / `10.8:1` Dark) and standalone app installation. |
+
+### Under-the-Hood DevTools Checks
+Technical reviewers opening Chrome DevTools (`F12`) on production can verify:
+1. **CSP-Safe Validation & Local Privacy (`Zod v4` `jitless`):** Open **Console → Issues** to confirm no `'eval'` CSP violations (`globalThis.__zod_globalConfig` sets `jitless: true` before bundle load), and inspect **Application → Local Storage** to verify saved cities, Tasbih counts, and Quran bookmarks persist locally with no accounts or tracking cookies.
+2. **SPA Rewrites, Strict CSP & Container Parity:** Hard-refresh (`Ctrl + Shift + R`) any deep route such as `/quran` or `/tools/qibla` and inspect **Network → Response Headers** for status `200`, strict `Content-Security-Policy` (`script-src 'self'`, whitelisting only AlQuran Cloud, Open-Meteo, and BigDataCloud), `Strict-Transport-Security`, `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, and `Permissions-Policy` (`camera=(), microphone=(), geolocation=(self)`).
+3. **Critical Path, Splash & Crawler Endpoints:** Inspect Vite 8 vendor chunking, async `LazyMotion`, non-blocking font promotion ([`/theme-init.js`](https://miqatak-prayer.vercel.app/theme-init.js)), externalized splash styling ([`/splash.css`](https://miqatak-prayer.vercel.app/splash.css)), [`/site.webmanifest`](https://miqatak-prayer.vercel.app/site.webmanifest), [`/favicon.svg`](https://miqatak-prayer.vercel.app/favicon.svg), [`/robots.txt`](https://miqatak-prayer.vercel.app/robots.txt), [`/sitemap.xml`](https://miqatak-prayer.vercel.app/sitemap.xml), [`/llms.txt`](https://miqatak-prayer.vercel.app/llms.txt), and the compressed `1200×630` [`/og-image.jpg`](https://miqatak-prayer.vercel.app/og-image.jpg).
+
+---
+
+
 ### 🌟 Featured Architecture (Coming Soon):
 1. **Book Store**: A massive library platform featuring advanced styling architecture and adaptive themes.
 2. **Renewable Energy Hub**: A high-impact, interactive landing page showcasing modern sustainable solutions.
