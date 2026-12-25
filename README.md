@@ -59,25 +59,55 @@ As a performance-oriented developer, my local environment is built for speed and
 ### 🛠️ Engineering Stack & Insights
 
 
+<!-- Core Languages -->
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JS ES6+" />
+  <img src="https://img.shields.io/badge/Sass_(SCSS)-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass / SCSS" />
 </p>
 
+<!-- Frontend Frameworks, State & UI -->
 <p align="center">
   <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux Toolkit" />
+  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router" />
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod" />
+  <img src="https://img.shields.io/badge/Lucide_React-F56565?style=for-the-badge&logo=lucide&logoColor=white" alt="Lucide React" />
 </p>
 
+<!-- APIs, Security & Standards -->
+<p align="center">
+  <img src="https://img.shields.io/badge/RESTful_APIs-0A66C2?style=for-the-badge" alt="RESTful APIs" />
+  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
+  <img src="https://img.shields.io/badge/Web_Crypto_API-1E293B?style=for-the-badge" alt="Web Crypto API" />
+  <img src="https://img.shields.io/badge/i18n_%26_RTL-0F766E?style=for-the-badge" alt="i18n & RTL" />
+  <img src="https://img.shields.io/badge/Technical_SEO-047857?style=for-the-badge" alt="Technical SEO" />
+</p>
+
+<!-- Tooling & Deployment -->
 <p align="center">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
+  <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" />
+</p>
+
+<!-- Applied AI Engineering -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API" />
+  <img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google AI Studio" />
+  <img src="https://img.shields.io/badge/LM_Studio-4338CA?style=for-the-badge" alt="LM Studio" />
+  <img src="https://img.shields.io/badge/Qwen_2.5_Coder-615CED?style=for-the-badge" alt="Qwen 2.5 Coder" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-1F2937?style=for-the-badge" alt="Prompt Engineering" />
 </p>
 
 
